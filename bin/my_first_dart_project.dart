@@ -2,5 +2,5 @@
 import 'package:my_first_dart_project/variables.dart' as variables;
 
 void main(List<String> arguments) {
-  variables.runVariables();
+  variables.runInternLog();
 }
