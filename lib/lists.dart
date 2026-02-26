@@ -54,5 +54,8 @@ void main(){
 
   int total = rollNo.reduce((a,b)=>(a+b));
   print(total);
-  
-}
+
+  rollNo.forEach((e) => print('hello roll no $e'));
+
+  rollNo
+} 
